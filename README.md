@@ -80,3 +80,17 @@ The 2018 version of the paper and pres. is [here](old_paper_and_pres/).
 ### Authors
 
 Rajashekar Chintalapati, Suriyan Laohaprapanon, and Gaurav Sood
+
+<!-- adjacent:start -->
+
+## 🔗 Adjacent Repositories
+
+- [appeler/.github](https://github.com/appeler/.github)
+- [appeler/ethnicolr](https://github.com/appeler/ethnicolr) — Canonical package for name-based race and ethnicity estimates using Census, voter-file, and Wikipedia/Wikidata models.
+- [appeler/edit_names](https://github.com/appeler/edit_names) — Predict Race and Ethnicity Based on Race/Ethnicity of "Nearest" Names
+- [appeler/colornumber](https://github.com/appeler/colornumber) — Predict the distribution of race/ethnicity for a last name
+- [appeler/sound_names](https://github.com/appeler/sound_names) — Sound Names: Predict Race and Ethnicity Based on the Sequence of Sounds
+
+_Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
+
+<!-- adjacent:end -->
