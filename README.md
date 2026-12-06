@@ -87,9 +87,9 @@ Rajashekar Chintalapati, Suriyan Laohaprapanon, and Gaurav Sood
 
 - [appeler/.github](https://github.com/appeler/.github)
 - [appeler/ethnicolr](https://github.com/appeler/ethnicolr) — Canonical package for name-based race and ethnicity estimates using Census, voter-file, and Wikipedia/Wikidata models.
-- [appeler/edit_names](https://github.com/appeler/edit_names) — Predict Race and Ethnicity Based on Race/Ethnicity of "Nearest" Names
+- [appeler/naamkaran](https://github.com/appeler/naamkaran) — generative model for names
 - [appeler/colornumber](https://github.com/appeler/colornumber) — Predict the distribution of race/ethnicity for a last name
-- [appeler/sound_names](https://github.com/appeler/sound_names) — Sound Names: Predict Race and Ethnicity Based on the Sequence of Sounds
+- [appeler/ethnicolor](https://github.com/appeler/ethnicolor) — Race and Ethnicity based on name using data from census, voter reg. files, etc.
 
 _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
